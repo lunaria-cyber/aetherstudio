@@ -1,0 +1,10 @@
+# build output
+/dist/
+*.exe
+/aetherstudio
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aether Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 3l11 6.5v13L16 29 5 22.5v-13z%22 fill=%22none%22 stroke=%22%2354D9FF%22 stroke-width=%222%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="ambient" aria-hidden="true">
+  <div class="amb-grid"></div>
+  <div class="amb-glow"></div>
+  <div class="amb-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div id="app">
+  <canvas id="gl"></canvas>
+  <canvas id="overlay"></canvas>
+</div>
+<div id="boot">
+  <div class="boot-inner">
+    <svg class="boot-logo" viewBox="0 0 32 32" fill="none"><defs><linearGradient id="blg" x1="4" y1="4" x2="28" y2="28"><stop stop-color="#B5F4FF"/><stop offset=".55" stop-color="#54D9FF"/><stop offset="1" stop-color="#8B78FF"/></linearGradient></defs><path class="boot-hex" d="M16 2.8l11.4 6.6v13.2L16 29.2 4.6 22.6V9.4z" stroke="url(#blg)" stroke-width="1"/><path class="boot-tri" d="M16 8.5l6.5 13H9.5z" stroke="url(#blg)" stroke-width="1" stroke-linejoin="round"/><path d="M16 15v6.5" stroke="#54D9FF" stroke-width="1" stroke-linecap="round"/><circle cx="16" cy="13.2" r="1.1" fill="#B5F4FF"/></svg>
+    <div class="boot-title">AETHER <span>STUDIO</span></div>
+    <div class="boot-sub">DIGITAL ILLUSTRATION WORKSTATION</div>
+    <div class="boot-progress"><div id="boot-bar"></div></div>
+    <div class="boot-step"><span class="boot-dot"></span>INITIALIZING · <span id="boot-step">SYSTEM</span></div>
+    <div id="boot-err"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
